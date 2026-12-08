@@ -1,4 +1,3 @@
-# Naming Conventions
 
 Stack: React + TypeScript + Vite + CSS Modules (frontend), Node.js + Express + TypeScript (backend), PostgreSQL (database).
 
